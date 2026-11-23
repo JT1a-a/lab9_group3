@@ -47,3 +47,7 @@
 | 24     | A train must be present before departing                     |
 
 
+| number | invariant |
+|--------|-----------|
+| 16     | 5         |
+
